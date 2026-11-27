@@ -44,10 +44,6 @@ MEM_238   - 0071-combase-std_unmarshal_interface-release-apartment-on.patch
 MEM_239   - 0072-combase-get_library_for_classid-Relase-activation-co.patch
 MEM_240   - 0073-combase-SendReceive-release-apartment-on-error-path.patch
 MEM_234   - 0074-combase-Free-object-after-Marshaling-interface.patch
-API_59    - 0075-wineboot-Only-close-registry-key-if-it-was-opened.patch
-PANIC_775 - 0084-rtworkq-create_async_result-set-output-variable.patch
-PANIC_200 - 0085-rtworkq-alloc_work_item-handle-memory-failure.patch
-ERR_412   - 0086-rtworkq-RtwqAddPeriodicCallback-dont-assign-output-o.patch
 LOGIC_764 - 0087-quartz-SetDefaultSyncSource-dont-reset-filter-if-one.patch
 LOGIC_765 - 0088-quartz-all_renderers_seek-compare-correct-hr-value.patch
 PANIC_11  - 0089-quartz-GetPreferredAspectRatio-use-correct-interface.patch
