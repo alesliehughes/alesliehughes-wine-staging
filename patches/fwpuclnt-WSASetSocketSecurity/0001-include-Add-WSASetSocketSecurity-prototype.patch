@@ -1,4 +1,4 @@
-From 2e97502c9e4460285d00ce69b00bcb1233b8ed31 Mon Sep 17 00:00:00 2001
+From 4d63cee0e34ab7a4fd315383ce4e921fe91c7d98 Mon Sep 17 00:00:00 2001
 From: Alistair Leslie-Hughes <leslie_alistair@hotmail.com>
 Date: Wed, 11 Nov 2026 15:52:46 +1100
 Subject: [PATCH] include: Add WSASetSocketSecurity prototype
@@ -10,7 +10,7 @@ Subject: [PATCH] include: Add WSASetSocketSecurity prototype
  3 files changed, 22 insertions(+), 1 deletion(-)
 
 diff --git a/include/mstcpip.h b/include/mstcpip.h
-index c7dffd55f12..097c3e91189 100644
+index b63114a245d..d0547ff27d5 100644
 --- a/include/mstcpip.h
 +++ b/include/mstcpip.h
 @@ -20,6 +20,8 @@
@@ -22,9 +22,9 @@ index c7dffd55f12..097c3e91189 100644
  struct tcp_keepalive
  {
      ULONG onoff;
-@@ -27,6 +29,20 @@ struct tcp_keepalive
-     ULONG keepaliveinterval;
- };
+@@ -39,6 +41,20 @@ typedef struct _TCP_INITIAL_RTO_PARAMETERS
+ #define TCP_INITIAL_RTO_DEFAULT_MAX_SYN_RETRANSMISSIONS     0
+ #define TCP_INITIAL_RTO_NO_SYN_RETRANSMISSIONS              ((UCHAR)-2)
  
 +typedef enum _SOCKET_SECURITY_PROTOCOL
 +{
