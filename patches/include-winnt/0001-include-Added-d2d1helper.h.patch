@@ -1,4 +1,4 @@
-From a6d22e0eafefc7f3592a376a04ef23fb6f216f9f Mon Sep 17 00:00:00 2001
+From 24d407864f8ed5a356b5bd9995e9cc1610e9463b Mon Sep 17 00:00:00 2001
 From: Alistair Leslie-Hughes <leslie_alistair@hotmail.com>
 Date: Thu, 18 Jul 2019 13:40:01 +1000
 Subject: [PATCH] include: Added d2d1helper.h
@@ -10,7 +10,7 @@ Subject: [PATCH] include: Added d2d1helper.h
  create mode 100644 include/d2d1helper.h
 
 diff --git a/include/Makefile.in b/include/Makefile.in
-index 27d71a11f54..87b3f87c7b1 100644
+index 4eda24d3379..b35625f7b48 100644
 --- a/include/Makefile.in
 +++ b/include/Makefile.in
 @@ -123,6 +123,7 @@ SOURCES = \
@@ -18,9 +18,9 @@ index 27d71a11f54..87b3f87c7b1 100644
  	d2d1effects_1.idl \
  	d2d1effects_2.idl \
 +	d2d1helper.h \
+ 	d2d1svg.idl \
  	d2dbasetypes.h \
  	d2derr.h \
- 	d3d.h \
 diff --git a/include/d2d1helper.h b/include/d2d1helper.h
 new file mode 100644
 index 00000000000..3a135085932
